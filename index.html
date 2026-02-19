@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cabin:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cabin', sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; text-align: left; }
+        
+        .container { 
+            width: 90%; /* Biar fleksibel di layar HP */
+            max-width: 700px; /* Tambah sedikit dari 500px biar CV nggak terlalu sesak */
+            margin: 50px auto; 
+            padding: 30px; 
+            background-color: white; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+            border-radius: 15px; 
+            display: flex; /* Tambahkan ini */
+            flex-direction: column; /* Biar isinya tetap urut ke bawah */
+        }
+
+
+        /* Tetap pertahankan ini untuk mengatur perilaku link judul */
+        #main-title { cursor: pointer;
+                      margin-bottom: -5px;
+                      display: inline-block;
+                      transition: 0.2s;
+                      text-decoration: none; }
+
+        /* 1. Atur warna dasar h1 di dalam judul jadi hitam */
+        #main-title h1 {
+              color: #333; /* Ini akan mengunci halaman lain agar tetap hitam */
+              margin: 0;
+              display: inline-block; }
+
+        /* 2. Warna-warni per kata (Hanya muncul jika ada class c1-c4) */
+        .c1 { color: #ff7300; font-style: italic; transition: 0.3s; } /* Oranye */
+        .c2 { color: #2dbb0a; font-style: italic; transition: 0.3s; } /* Hijau */
+        .c3 { color: #000000; font-style: italic; transition: 0.3s; } /* Hitam */
+        .c4 { color: #ff008c; font-style: italic; transition: 0.3s; } /* Pink */
+
+        /* 3. Efek Hover (Semua jadi hitam pekat saat disentuh) */
+        #main-title:hover h1, 
+        #main-title:hover h1 span {
+              color: #000000 !important; }
+
+
+        .btn { 
+            display: block; padding: 15px; text-align: center; background-color: #007bff; 
+            color: white !important; text-decoration: none; margin: 12px 0; 
+            border-radius: 8px; border: none; width: 100%; font-size: 16px; 
+            cursor: pointer; font-weight: bold; box-sizing: border-box;
+        }
+        .btn:hover { background-color: #0056b3; }
+        
+        .page-content { display: none; }
+
+        #home { display: block; }
+
+        hr { border: 0; border-top: 1px solid #eee; margin: 0px 0; }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div style="text-align: justify; font-family: 'Cabin', sans-serif; margin: 0; padding: 0; color: #333; line-height: 1.5;">
+        
+            <div style="margin-top: 0px; margin-bottom: -15px;">
+                <span style="font-weight: 700; font-size: 32px;">Fawaid Muhammad</span>
+            </div>
+        
+        <p style="margin-bottom: -10px; color: #333;">
+            Batam, Indonesia | 
+            <a href="mailto:mushovaalawi@gmail.com" style="color: #333; text-decoration: none;">mushovaalawi@gmail.com</a> | 
+            <a href="https://wa.me/6287722666040" style="color: #333; text-decoration: none;">0877 2266 6040</a>
+        </p>
+
+        <p style="margin-bottom: 15px;">
+            I am a fresh graduate who has ability to interact with a wide variety of people, adapting
+            to new environments and problem-solving collaboratively. I also had experience as a
+            documentation in a language organization at High School. Willing to learn new things
+            and like to be challenged.
+        </p>
+
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Work Experiences</h2>
+        <div style="margin-bottom: 10px;">
+        <p style="margin: 0; font-weight: 700; font-size: 19px;">
+        Part-time • Cook Helper • Hakata Ikkousha Mega Mall Batam 
+        <span style="font-weight: 400; font-size: 14px;">(2025 Dec)</span></p>
+            Cracking boiled egg and split into two pieces |
+            Dish-washing plate, glass and cooking utensils |
+            Weighing cheese with standard weights and putting into a zip-lock</br>
+        <p style="margin: 0; font-weight: 700; font-size: 19px;">
+        Contract • Sales Counter • Gramedia Sudirman Yogyakarta
+        <span style="font-weight: 400; font-size: 14px;">(2024 Aug — 2025 Feb)</span></p>
+            Serve and explain items that customers looking for |
+            Create and send daily email reports |
+            Recording incoming, new, and sold stock</br>
+        </div>
+
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Organization Experiences</h2>
+        <div style="margin-bottom: 10px;">
+        <p style="margin: 0; font-weight: 700; font-size: 19px;">
+        Internship • Pengadilan Agama Kota Yogyakarta 
+        <span style="font-weight: 400; font-size: 14px;">(2022 Nov)</span></p>
+            Attend and listen to open court sessions |
+            Practicing legal proceedings with a role play |
+            Listening to case administration explanations</br>
+        <p style="margin: 0; font-weight: 700; font-size: 19px;">
+        Secretary • KKN 108 Mojodoyong, Sragen
+        <span style="font-weight: 400; font-size: 14px;">(2022 Jul — 2022 Aug)</span></p>
+            Recapping the discussion at every meeting |
+            Collecting and organize reports per division |
+            Writing letters and collecting documents</br>
+        <p style="margin: 0; font-weight: 700; font-size: 19px;">
+        Documentation • Student Language Improvement
+        <span style="font-weight: 400; font-size: 14px;">(2016 Aug — 2015 Aug)</span></p>
+            Collecting documents for every event |
+            Edit introductory videos for speech events |
+            Acting as an operator for each organizational event</br>
+        </div>
+        
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Educations</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px;">
+            <div style="flex: 1; min-width: 300px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                    UIN Sunan Kalijaga Yogyakarta</p>
+                    Perbandingan Mazhab
+                    <span style="font-weight: 400; font-size: 14px;">
+                    (Bachelor of Islamic Law)</span></br>
+                    (2019 - 2024)
+                    <span style="font-weight: 400; font-size: 14px;">
+                    GPA: 3.76</span>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                    MA Wahid Hasyim Sleman</p>
+                    Social Science</br>
+                    (2015 - 2018)</br>
+            </div>
+        </div>
+        
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Certificated</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;">
+            <div style="flex: 1; min-width: 200px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                TOEFL</p>
+                Listening, Writing, Reading</br>
+                <span style="font-weight: 400; font-size: 14px;">
+                score: 500 • Dec 2025</span>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                TIK</p>
+                Word, Excel, PowerPoint</br>
+                <span style="font-weight: 400; font-size: 14px;">
+                score: 72,5</span>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                HSE</p>
+                No. Register (1005110825)</br>
+            </div>
+        </div>
+
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Hard Skill</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;">
+            <div style="flex: 1; min-width: 150px;">
+            <p style="margin: 0; font-weight: 700; font-size: 17px;">
+                Microsoft Office 365</p>
+                <span style="font-weight: 400; font-size: 12px;">
+                Word, Excel, PowerPoint, Teams</br>
+                OneNote, Outlook, OneDrive</span>
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                Casual Writing</p>
+                <span style="font-weight: 400; font-size: 14px;">
+                Medium</span>
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+            <p style="margin: 0; font-weight: 700; font-size: 17px;">
+                Project Management</p>
+                <span style="font-weight: 400; font-size: 14px;">
+                Notion</span>
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                Video Editing</p>
+                <span style="font-weight: 400; font-size: 14px;">
+                Sony Vegas, InShot</span>
+            </div>
+        </div>
+
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Soft Skill</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;">
+            <div style="flex: 1; min-width: 150px;">
+                <span style="font-weight: 400; font-size: 15px;">
+                Problem-solving (8/10)</span></br>
+                Negotiation (9/10)
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+                Teamwork (8/10)</br>
+                Blogging (5/10)
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+                Creativity (6/10)</br>
+                <span style="font-weight: 400; font-size: 15px;">
+                Time Management (6/10)</span>
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+                Leadership (8/10)
+            </div>
+        </div>
+        
+        <h2 style="border-bottom: 2px solid; margin: 15px 0 5px 0;">
+            Others</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px;">
+            <div style="flex: 1; min-width: 300px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                    Hobbies</p>
+                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;">
+                        <div style="flex: 1; min-width: 100px;">
+                            Programming</br>
+                            Singing
+                        </div>
+                        <div style="flex: 1; min-width: 100px;">
+                            Cooking</br>
+                            Do-it-yourself
+                        </div>
+                        <div style="flex: 1; min-width: 100px;">
+                            Badminton</br>
+                            Table Tennis
+                        </div>
+                    </div>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+            <p style="margin: 0; font-weight: 700; font-size: 19px;">
+                    Personal Information</p>
+                    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;">
+                        <div style="flex: 1; min-width: 150px;">
+                            Height 168 cm</br>
+                            Weight 60 kg
+                        </div>
+                        <div style="flex: 1; min-width: 150px;">
+                            Birth Year 2000</br>
+                            (25 years old)
+                        </div>
+                    </div>
+            </div>         
+        </div>
+
+    </div>
+    </div>
+    </div>
+
+</body>
+</html>
